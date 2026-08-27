@@ -33,7 +33,7 @@ de verdade na conta.)_
 - [ ] CloudTrail Event history confirmado
 - [ ] Sample findings gerados
 
-_(Prints em `screenshots/contexto-*.png`.)_
+_(Prints em `screenshots/contexto/`.)_
 
 ---
 
@@ -50,7 +50,7 @@ Formato do nome de um finding: `ThreatPurpose:Recurso/FamiliaDaAmeaca`.
 - Veredito (VP / FP) e porque:
 - Resposta e mitigacao:
 
-_(Prints: `screenshots/f1-*.png`)_
+_(Prints: `screenshots/f1-exfiltration-s3/`)_
 
 ### Finding 2 - Policy:S3/BucketAnonymousAccessGranted (Alta)
 
@@ -61,7 +61,7 @@ _(Prints: `screenshots/f1-*.png`)_
 - Veredito (VP / FP) e porque:
 - Resposta e mitigacao:
 
-_(Prints: `screenshots/f2-*.png`)_
+_(Prints: `screenshots/f2-bucket-public/`)_
 
 ### Finding 3 - PrivilegeEscalation:Runtime/ContainerMountsHostDirectory (Media)
 
@@ -72,7 +72,7 @@ _(Prints: `screenshots/f2-*.png`)_
 - Veredito (VP / FP) e porque:
 - Resposta e mitigacao:
 
-_(Prints: `screenshots/f3-*.png`)_
+_(Prints: `screenshots/f3-container-mount/`)_
 
 ### Finding 4 - Trojan:Runtime/DropPoint (Media)
 
@@ -83,7 +83,7 @@ _(Prints: `screenshots/f3-*.png`)_
 - Veredito (VP / FP) e porque:
 - Resposta e mitigacao:
 
-_(Prints: `screenshots/f4-*.png`)_
+_(Prints: `screenshots/f4-droppoint/`)_
 
 ---
 
@@ -96,7 +96,7 @@ CloudTrail. Preencher com os campos eventName, userIdentity, sourceIPAddress, ev
 - Como apareceu no log:
 - Como um analista reconstruiria isso:
 
-_(Print: `screenshots/cloudtrail-*.png`)_
+_(Prints: `screenshots/cloudtrail/`)_
 
 ---
 
