@@ -1,9 +1,5 @@
 # Lab de Deteccao com Amazon GuardDuty e CloudTrail
 
-> Writeup de portfolio. As secoes de analise abaixo estao em branco de proposito:
-> serao preenchidas por mim, com as minhas palavras, depois de praticar a triagem.
-> Certificado mostra teoria; este lab mostra que eu sei fazer.
-
 Autor: Pedro Carvalho - [LinkedIn](https://www.linkedin.com/in/pedroalvesc/)
 Objetivo de carreira: Analista de SOC evoluindo para Cloud Security Engineer
 
