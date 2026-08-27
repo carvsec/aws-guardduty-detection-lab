@@ -18,10 +18,6 @@ _(2 a 3 frases: o que eu quis provar ou aprender com este lab.)_
 | Servicos | Amazon GuardDuty, AWS CloudTrail |
 | Tipo de findings | Sample findings do GuardDuty (Sample = true) |
 
-_(Nota de integridade: os findings analisados sao de amostra, gerados por mim no
-GuardDuty. A investigacao real no CloudTrail, passo 5, foi feita com uma acao minha
-de verdade na conta.)_
-
 ## 3. Setup
 
 - [ ] Budget zero-spend criado (higiene de custo)
