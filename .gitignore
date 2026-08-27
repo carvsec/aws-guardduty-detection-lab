@@ -1,0 +1,7 @@
+# Windows / OneDrive
+desktop.ini
+Thumbs.db
+ehthumbs.db
+
+# macOS
+.DS_Store
