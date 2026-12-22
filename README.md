@@ -1,6 +1,6 @@
 # Lab de detecção com Amazon GuardDuty e CloudTrail
 
-Sou Pedro Carvalho, estudante de Segurança da Informação com foco em SOC e Blue Team. Neste lab eu pratiquei triagem de alertas em nuvem com Amazon GuardDuty e investigação de eventos com AWS CloudTrail.
+Neste lab eu pratiquei triagem de alertas em nuvem com Amazon GuardDuty e investigação de eventos com AWS CloudTrail.
 
 ## Objetivo
 
